@@ -31,7 +31,7 @@
 |flytta 
 
 |remote
-|fjärrförvar
+|fjärr-
 
 |repository
 |förvar/repo
