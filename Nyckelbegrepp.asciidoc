@@ -1,0 +1,64 @@
+
+.Översättning av nyckelbegrepp
+[%header,cols=2*]
+|===
+|Engelska |Svenska
+|amend
+|tillägga
+
+|branch
+|gren/förgrena
+
+|check out
+|checka ut
+
+|cherry-pick
+|plocka russin
+
+|commit
+|förbinda
+
+|merge
+|sammanslå
+
+|pull
+|hämta
+
+|push
+|skicka
+
+|rebase
+|flytta 
+
+|remote
+|fjärrförvar
+
+|repository
+|förvar/repo
+
+|reset
+|återställa
+
+|resolved
+|löst
+
+|revert
+|återgå
+
+|squash
+|trycka ihop
+
+|stage
+|förbereda
+
+|staging area
+|förberedda ytan
+
+|stash
+|gömma
+
+|tag
+|etikett
+
+|tracked
+|spårad
