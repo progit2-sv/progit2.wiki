@@ -1,64 +1,97 @@
 
 .Översättning av nyckelbegrepp
-[%header,cols=2*]
+[%header,cols=3*]
 |===
-|Engelska |Svenska
+|Engelska |Svenska | Kommentarer
 |amend
-|tillägga
+|korrigera
+|-
 
 |branch
-|gren/förgrena
+|gren
+|-
 
-|check out
+|checkout
 |checka ut
+|-
 
 |cherry-pick
 |plocka russin
+|-
 
 |commit
-|förbinda
+|incheckning
+|-
+
+|directory
+|mapp
+|-
+
+|fetch
+|hämta?
+|Lätt att blanda ihop med _pull_...
 
 |merge
-|sammanslå
+|fusionera?
+|Åsyftar verbet: Merge branches -> Fusionera grenar
 
 |pull
 |hämta
+|Lätt att blanda ihop med _fetch_...
 
 |push
-|skicka
+|sända
+|-
 
 |rebase
-|flytta 
+|flytta
+|-
 
 |remote
 |fjärr-
+|Används som förled till alla _fjärr_-operationer i syfte att 
+ påpeka att något inte enbart sker lokalt.
 
 |repository
-|förvar/repo
+|arkiv
+|-
 
 |reset
 |återställa
+|-
 
-|resolved
-|löst
+|resolve
+|lösa
+|-
 
 |revert
-|återgå
+|ångra?
+|-
 
 |squash
 |trycka ihop
+|-
 
 |stage
-|förbereda
+|välja?
+|Åsyftar verbet: Stage file -> välj fil
 
 |staging area
-|förberedda ytan
+|?
+|-
 
 |stash
 |gömma
+|-
 
 |tag
-|etikett
+|etikett? uppmärka?
+|-
 
 |tracked
 |spårad
+|-
+
+|worktree
+|arbetsyta
+|-
