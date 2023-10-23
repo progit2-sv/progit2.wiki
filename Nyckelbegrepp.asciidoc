@@ -32,15 +32,15 @@
 |Lätt att blanda ihop med _pull_...
 
 |merge
-|fusionera?
-|Åsyftar verbet: Merge branches -> Fusionera grenar
+|fusionera? sammanfoga? kombinera?
+|Merge branches -> Fusionera grenar
 
 |pull
-|hämta
+|hämta? applicera?
 |Lätt att blanda ihop med _fetch_...
 
 |push
-|sända
+|sända, skicka?
 |-
 
 |rebase
@@ -66,15 +66,15 @@
 
 |revert
 |ångra?
-|-
+|Revert commit -> ångra incheckning
 
 |squash
-|trycka ihop
-|-
+|trycka ihop, förena?
+|Squash all commits -> Förena alla incheckningar
 
 |stage
 |välja?
-|Åsyftar verbet: Stage file -> välj fil
+|Stage file -> välj fil
 
 |staging area
 |?
@@ -90,7 +90,7 @@
 
 |tracked
 |spårad
-|-
+|Tracked file -> Spårad fil
 
 |worktree
 |arbetsyta
